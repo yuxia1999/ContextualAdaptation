@@ -4,8 +4,8 @@
 This project is designed for the production of the paper titled Contextual adaptation provides a unified explanation for multidimensional prosociality.
 
 ## Implementation Details
-- Data generation codes were implemented in **Julia 1.9.4**
-- Figure plotting codes were implemented in **Python 3.11.5**
+- Julia scripts were tested with **Julia 1.12.6**
+- Figure plotting scripts were tested with **Python 3.13.12**
 
 # FILE STRUCTURE
 
@@ -13,6 +13,7 @@ This project is designed for the production of the paper titled Contextual adapt
 - `frequencyPrediction.jl` - Computes structure-coefficients for given networks
 - `networkModification.jl` - Generates group partitions for given networks
 - `frequencySimulation.jl` - Monte Carlo simulation of strategy frequencies in given networks.
+- `evolutionOfContextualAdaptation.jl` - Simulates the coevolution of strategies and group partitions in the donation game.
 - `demo.jl` - An example
 
 **Note**: Input network nodes must be labeled consecutively starting from `0` when using this code for calculations.
@@ -20,36 +21,32 @@ This project is designed for the production of the paper titled Contextual adapt
 ## Visualization Resources
 - `Figure2/` - Data and code for Figure 2 
 - `Figure3/` - Data and code for Figure 3
+- `Figure4/` - Data and code for Figure 4
 - `ExtendedDataFig1/` - Data and code for Extended Data Figure 1
 - `ExtendedDataFig2/` - Data and code for Extended Data Figure 2
 - `ExtendedDataFig3/` - Data and code for Extended Data Figure 3
 - `ExtendedDataFig4/` - Data and code for Extended Data Figure 4
-- `ExtendedDataFig5/` - Data and code for Extended Data Figure 5
 - `ExtendedDataFig6/` - Data and code for Extended Data Figure 6
 - `ExtendedDataFig7/` - Data and code for Extended Data Figure 7
 - `ExtendedDataFig8/` - Data and code for Extended Data Figure 8
-- `ExtendedDataFig9/` - Data and code for Extended Data Figure 9
 - `ExtendedDataFig10/` - Data and code for Extended Data Figure 10
-- `ExtendedDataFig13/` - Data and code for Extended Data Figure 13
+- `ExtendedDataFig11/` - Data and code for Extended Data Figure 11
 
-All data are provided as ZIP archives. **Please unzip the corresponding data archive into the same directory before running the plotting code.**
-
-## Empirical Data
-- `EmpiricalNetwork_edgelist/` - Edge lists of four empirical social networks analyzed in the study
+The plotting scripts read their ZIP archives directly. **Keep each archive alongside its plotting script.**
 
 ## Synthetic Data
 - `SF_50_degree4_1.txt` – Edge list of a scale-free network with 50 nodes and an average degree of 4
+- `SF_200_degree4_1.txt` – Edge list of a scale-free network with 200 nodes and an average degree of 4
 
 # SYSTEM REQUIREMENTS
 ## Operating Systems
 
-- **Tested on:** Windows 11 
+- **Tested on:** macOS
 - **Hardware:** Standard desktop computer (e.g., Intel i7, 16GB RAM)  
 
 ## Software Dependencies
 - **Required Python Packages:**
 ```
-json
 matplotlib
 numpy
 ```
@@ -57,15 +54,11 @@ numpy
 - **Required Julia Packages**
 ```
 ArgParse
-DataFrames
 Distributions
 IterativeSolvers
-LinearAlgebra
-Printf
-Random
-SparseArrays
-StatsBase
 ```
+
+The Julia scripts also use `DelimitedFiles`, `LinearAlgebra`, `Random`, and `SparseArrays` from the standard library.
 
 # INSTALLATION
 
@@ -92,9 +85,19 @@ After installation, Julia will be accessible through your command-line interface
 $ julia demo.jl
 ```
 
+To generate figure panels, run the corresponding Python script from this directory.
+
+```console
+$ python Figure2/Figure2.py
+```
+
+The generated panels are saved in `panels/` in the working directory.
+
+For an example of the donation game with evolving groups, uncomment the demo block in `evolutionOfContextualAdaptation.jl` and run `julia evolutionOfContextualAdaptation.jl`.
+
 ### Expected Output
 
-The structure-coefficients lambda1, lambda2, lambda3, K1 and K2 of the network will be printed.
+`demo.jl` prints the structure coefficients lambda1, lambda2, lambda3, K1 and K2, and the critical benefit-to-cost ratios.
   
 ### Runtime for Demo
 
