@@ -1,7 +1,7 @@
 # Contextual adaptation
 
 # DESCRIPTION
-This project is designed for the production of the paper titled ”Contextual adaptation unifies multidimensional prosociality“.
+This project is designed for the production of the paper titled Contextual adaptation provides a unified explanation for multidimensional prosociality.
 
 ## Implementation Details
 - Julia scripts were tested with **Julia 1.12.6**
@@ -104,6 +104,9 @@ For an example of the donation game with evolving groups, uncomment the demo blo
 ~20 seconds on a standard desktop computer.
 
 # PSEUDOCODE FOR SIMULATION
+
+The pseudocode below describes the fixed-group simulation in `frequencySimulation.jl`.
+
 ```
 ## Inputs
 - A network `G` (nodes represent individuals, edges represent potential interactions)
