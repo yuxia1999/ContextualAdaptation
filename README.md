@@ -1,4 +1,4 @@
-# Contextual-adaptation-provides-a-unified-explanation-for-multidimensional-prosociality
+# Contextual adaptation
 
 # DESCRIPTION
 This project is designed for the production of the paper titled Contextual adaptation provides a unified explanation for multidimensional prosociality.
