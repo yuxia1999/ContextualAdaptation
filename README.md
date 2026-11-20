@@ -1,7 +1,7 @@
 # Contextual adaptation
 
 # DESCRIPTION
-This project is designed for the production of the paper titled Contextual adaptation provides a unified explanation for multidimensional prosociality.
+This project is designed for the production of the paper titled ”Contextual adaptation unifies multidimensional prosociality“.
 
 ## Implementation Details
 - Julia scripts were tested with **Julia 1.12.6**
