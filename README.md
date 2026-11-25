@@ -107,7 +107,7 @@ For an example of the donation game with evolving groups, uncomment the demo blo
 
 The pseudocode below describes the fixed-group simulation in `frequencySimulation.jl`.
 
-```
+
 ## Inputs
 - A network `G` (nodes represent individuals, edges represent potential interactions)
 - For each individual `i`, a partition of its neighbors into groups:  
@@ -151,7 +151,7 @@ For `t = 1` to `T`:
 
 ## Output
 Compute the frequency of each strategy across all `(individual, group)` pairs over the simulation (or at the end), and report the distribution.
-```
+
 
 # SUPPORT
 For any question about this program, please contact <br>
