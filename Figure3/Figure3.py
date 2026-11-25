@@ -511,7 +511,7 @@ def panel_c():
 
 
 def panel_d():
-    plot_stagHuntGame_gamma(0.01, 4, 1, 1, 1.5, 100, 0.005)
+    plot_stagHuntGame_gamma(0.01, 4, 1, 1.5, 1, 100, 0.005)
 
 
 def panel_e():
