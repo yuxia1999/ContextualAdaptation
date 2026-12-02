@@ -22,15 +22,7 @@ This project is designed for the production of the paper titled Contextual adapt
 - `Figure2/` - Data and code for Figure 2 
 - `Figure3/` - Data and code for Figure 3
 - `Figure4/` - Data and code for Figure 4
-- `ExtendedDataFig1/` - Data and code for Extended Data Figure 1
-- `ExtendedDataFig2/` - Data and code for Extended Data Figure 2
-- `ExtendedDataFig3/` - Data and code for Extended Data Figure 3
-- `ExtendedDataFig4/` - Data and code for Extended Data Figure 4
-- `ExtendedDataFig6/` - Data and code for Extended Data Figure 6
-- `ExtendedDataFig7/` - Data and code for Extended Data Figure 7
-- `ExtendedDataFig8/` - Data and code for Extended Data Figure 8
-- `ExtendedDataFig10/` - Data and code for Extended Data Figure 10
-- `ExtendedDataFig11/` - Data and code for Extended Data Figure 11
+- `Figure5/` - Data and code for Figure 5
 
 The plotting scripts read their ZIP archives directly. **Keep each archive alongside its plotting script.**
 
